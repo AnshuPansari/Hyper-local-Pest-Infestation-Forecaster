@@ -1,0 +1,656 @@
+{
+  "fields": [
+    {
+      "field_id": "field_000",
+      "location": {
+        "lat": 19.403288,
+        "lon": 78.518649
+      },
+      "area_hectares": 5.04,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.8,
+      "drone_image": "data/raw/drone/field_000.png",
+      "ndvi_image": "data/raw/satellite/field_000_ndvi.png"
+    },
+    {
+      "field_id": "field_001",
+      "location": {
+        "lat": 19.650827,
+        "lon": 79.56306
+      },
+      "area_hectares": 11.61,
+      "has_pest": true,
+      "pest_severity": 0.61,
+      "health_score": 0.62,
+      "drone_image": "data/raw/drone/field_001.png",
+      "ndvi_image": "data/raw/satellite/field_001_ndvi.png"
+    },
+    {
+      "field_id": "field_002",
+      "location": {
+        "lat": 20.330927,
+        "lon": 79.517298
+      },
+      "area_hectares": 7.93,
+      "has_pest": true,
+      "pest_severity": 0.52,
+      "health_score": 0.65,
+      "drone_image": "data/raw/drone/field_002.png",
+      "ndvi_image": "data/raw/satellite/field_002_ndvi.png"
+    },
+    {
+      "field_id": "field_003",
+      "location": {
+        "lat": 19.055668,
+        "lon": 78.234408
+      },
+      "area_hectares": 10.46,
+      "has_pest": true,
+      "pest_severity": 0.46,
+      "health_score": 0.66,
+      "drone_image": "data/raw/drone/field_003.png",
+      "ndvi_image": "data/raw/satellite/field_003_ndvi.png"
+    },
+    {
+      "field_id": "field_004",
+      "location": {
+        "lat": 19.735283,
+        "lon": 79.500379
+      },
+      "area_hectares": 17.42,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.82,
+      "drone_image": "data/raw/drone/field_004.png",
+      "ndvi_image": "data/raw/satellite/field_004_ndvi.png"
+    },
+    {
+      "field_id": "field_005",
+      "location": {
+        "lat": 18.380813,
+        "lon": 79.174861
+      },
+      "area_hectares": 4.54,
+      "has_pest": true,
+      "pest_severity": 0.67,
+      "health_score": 0.6,
+      "drone_image": "data/raw/drone/field_005.png",
+      "ndvi_image": "data/raw/satellite/field_005_ndvi.png"
+    },
+    {
+      "field_id": "field_006",
+      "location": {
+        "lat": 20.837861,
+        "lon": 78.571916
+      },
+      "area_hectares": 17.79,
+      "has_pest": true,
+      "pest_severity": 0.36,
+      "health_score": 0.69,
+      "drone_image": "data/raw/drone/field_006.png",
+      "ndvi_image": "data/raw/satellite/field_006_ndvi.png"
+    },
+    {
+      "field_id": "field_007",
+      "location": {
+        "lat": 18.290974,
+        "lon": 78.556813
+      },
+      "area_hectares": 2.6,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.9,
+      "drone_image": "data/raw/drone/field_007.png",
+      "ndvi_image": "data/raw/satellite/field_007_ndvi.png"
+    },
+    {
+      "field_id": "field_008",
+      "location": {
+        "lat": 18.691235,
+        "lon": 79.323118
+      },
+      "area_hectares": 15.93,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.78,
+      "drone_image": "data/raw/drone/field_008.png",
+      "ndvi_image": "data/raw/satellite/field_008_ndvi.png"
+    },
+    {
+      "field_id": "field_009",
+      "location": {
+        "lat": 18.623627,
+        "lon": 78.41088
+      },
+      "area_hectares": 14.31,
+      "has_pest": true,
+      "pest_severity": 0.75,
+      "health_score": 0.58,
+      "drone_image": "data/raw/drone/field_009.png",
+      "ndvi_image": "data/raw/satellite/field_009_ndvi.png"
+    },
+    {
+      "field_id": "field_010",
+      "location": {
+        "lat": 21.42084,
+        "lon": 79.830737
+      },
+      "area_hectares": 7.36,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.79,
+      "drone_image": "data/raw/drone/field_010.png",
+      "ndvi_image": "data/raw/satellite/field_010_ndvi.png"
+    },
+    {
+      "field_id": "field_011",
+      "location": {
+        "lat": 18.312454,
+        "lon": 79.965306
+      },
+      "area_hectares": 3.99,
+      "has_pest": true,
+      "pest_severity": 0.7,
+      "health_score": 0.59,
+      "drone_image": "data/raw/drone/field_011.png",
+      "ndvi_image": "data/raw/satellite/field_011_ndvi.png"
+    },
+    {
+      "field_id": "field_012",
+      "location": {
+        "lat": 19.423594,
+        "lon": 79.344305
+      },
+      "area_hectares": 17.27,
+      "has_pest": true,
+      "pest_severity": 0.52,
+      "health_score": 0.64,
+      "drone_image": "data/raw/drone/field_012.png",
+      "ndvi_image": "data/raw/satellite/field_012_ndvi.png"
+    },
+    {
+      "field_id": "field_013",
+      "location": {
+        "lat": 20.885551,
+        "lon": 79.276362
+      },
+      "area_hectares": 18.09,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.89,
+      "drone_image": "data/raw/drone/field_013.png",
+      "ndvi_image": "data/raw/satellite/field_013_ndvi.png"
+    },
+    {
+      "field_id": "field_014",
+      "location": {
+        "lat": 20.008983,
+        "lon": 79.818901
+      },
+      "area_hectares": 9.5,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.75,
+      "drone_image": "data/raw/drone/field_014.png",
+      "ndvi_image": "data/raw/satellite/field_014_ndvi.png"
+    },
+    {
+      "field_id": "field_015",
+      "location": {
+        "lat": 18.882369,
+        "lon": 79.154669
+      },
+      "area_hectares": 13.58,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.88,
+      "drone_image": "data/raw/drone/field_015.png",
+      "ndvi_image": "data/raw/satellite/field_015_ndvi.png"
+    },
+    {
+      "field_id": "field_016",
+      "location": {
+        "lat": 18.921783,
+        "lon": 79.300783
+      },
+      "area_hectares": 4.09,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.72,
+      "drone_image": "data/raw/drone/field_016.png",
+      "ndvi_image": "data/raw/satellite/field_016_ndvi.png"
+    },
+    {
+      "field_id": "field_017",
+      "location": {
+        "lat": 21.203947,
+        "lon": 78.979333
+      },
+      "area_hectares": 9.56,
+      "has_pest": true,
+      "pest_severity": 0.66,
+      "health_score": 0.6,
+      "drone_image": "data/raw/drone/field_017.png",
+      "ndvi_image": "data/raw/satellite/field_017_ndvi.png"
+    },
+    {
+      "field_id": "field_018",
+      "location": {
+        "lat": 21.941493,
+        "lon": 79.699293
+      },
+      "area_hectares": 7.5,
+      "has_pest": true,
+      "pest_severity": 0.63,
+      "health_score": 0.61,
+      "drone_image": "data/raw/drone/field_018.png",
+      "ndvi_image": "data/raw/satellite/field_018_ndvi.png"
+    },
+    {
+      "field_id": "field_019",
+      "location": {
+        "lat": 21.61359,
+        "lon": 79.070067
+      },
+      "area_hectares": 2.01,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.82,
+      "drone_image": "data/raw/drone/field_019.png",
+      "ndvi_image": "data/raw/satellite/field_019_ndvi.png"
+    },
+    {
+      "field_id": "field_020",
+      "location": {
+        "lat": 19.966892,
+        "lon": 78.931872
+      },
+      "area_hectares": 8.55,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.86,
+      "drone_image": "data/raw/drone/field_020.png",
+      "ndvi_image": "data/raw/satellite/field_020_ndvi.png"
+    },
+    {
+      "field_id": "field_021",
+      "location": {
+        "lat": 18.461811,
+        "lon": 79.686413
+      },
+      "area_hectares": 8.25,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.75,
+      "drone_image": "data/raw/drone/field_021.png",
+      "ndvi_image": "data/raw/satellite/field_021_ndvi.png"
+    },
+    {
+      "field_id": "field_022",
+      "location": {
+        "lat": 19.358205,
+        "lon": 78.361534
+      },
+      "area_hectares": 15.13,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.7,
+      "drone_image": "data/raw/drone/field_022.png",
+      "ndvi_image": "data/raw/satellite/field_022_ndvi.png"
+    },
+    {
+      "field_id": "field_023",
+      "location": {
+        "lat": 21.22289,
+        "lon": 79.768814
+      },
+      "area_hectares": 19.32,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.74,
+      "drone_image": "data/raw/drone/field_023.png",
+      "ndvi_image": "data/raw/satellite/field_023_ndvi.png"
+    },
+    {
+      "field_id": "field_024",
+      "location": {
+        "lat": 20.95998,
+        "lon": 79.951643
+      },
+      "area_hectares": 11.05,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.76,
+      "drone_image": "data/raw/drone/field_024.png",
+      "ndvi_image": "data/raw/satellite/field_024_ndvi.png"
+    },
+    {
+      "field_id": "field_025",
+      "location": {
+        "lat": 21.939518,
+        "lon": 78.158085
+      },
+      "area_hectares": 9.99,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.76,
+      "drone_image": "data/raw/drone/field_025.png",
+      "ndvi_image": "data/raw/satellite/field_025_ndvi.png"
+    },
+    {
+      "field_id": "field_026",
+      "location": {
+        "lat": 19.758267,
+        "lon": 79.736211
+      },
+      "area_hectares": 7.03,
+      "has_pest": true,
+      "pest_severity": 0.43,
+      "health_score": 0.67,
+      "drone_image": "data/raw/drone/field_026.png",
+      "ndvi_image": "data/raw/satellite/field_026_ndvi.png"
+    },
+    {
+      "field_id": "field_027",
+      "location": {
+        "lat": 21.902407,
+        "lon": 78.057499
+      },
+      "area_hectares": 18.88,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.72,
+      "drone_image": "data/raw/drone/field_027.png",
+      "ndvi_image": "data/raw/satellite/field_027_ndvi.png"
+    },
+    {
+      "field_id": "field_028",
+      "location": {
+        "lat": 19.498401,
+        "lon": 79.902318
+      },
+      "area_hectares": 3.55,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.84,
+      "drone_image": "data/raw/drone/field_028.png",
+      "ndvi_image": "data/raw/satellite/field_028_ndvi.png"
+    },
+    {
+      "field_id": "field_029",
+      "location": {
+        "lat": 20.115189,
+        "lon": 78.592861
+      },
+      "area_hectares": 3.53,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.82,
+      "drone_image": "data/raw/drone/field_029.png",
+      "ndvi_image": "data/raw/satellite/field_029_ndvi.png"
+    },
+    {
+      "field_id": "field_030",
+      "location": {
+        "lat": 18.546331,
+        "lon": 78.455813
+      },
+      "area_hectares": 19.79,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.75,
+      "drone_image": "data/raw/drone/field_030.png",
+      "ndvi_image": "data/raw/satellite/field_030_ndvi.png"
+    },
+    {
+      "field_id": "field_031",
+      "location": {
+        "lat": 21.939605,
+        "lon": 79.163211
+      },
+      "area_hectares": 10.32,
+      "has_pest": true,
+      "pest_severity": 0.71,
+      "health_score": 0.59,
+      "drone_image": "data/raw/drone/field_031.png",
+      "ndvi_image": "data/raw/satellite/field_031_ndvi.png"
+    },
+    {
+      "field_id": "field_032",
+      "location": {
+        "lat": 19.089218,
+        "lon": 79.963444
+      },
+      "area_hectares": 18.06,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.72,
+      "drone_image": "data/raw/drone/field_032.png",
+      "ndvi_image": "data/raw/satellite/field_032_ndvi.png"
+    },
+    {
+      "field_id": "field_033",
+      "location": {
+        "lat": 21.53285,
+        "lon": 78.182913
+      },
+      "area_hectares": 6.29,
+      "has_pest": true,
+      "pest_severity": 0.21,
+      "health_score": 0.74,
+      "drone_image": "data/raw/drone/field_033.png",
+      "ndvi_image": "data/raw/satellite/field_033_ndvi.png"
+    },
+    {
+      "field_id": "field_034",
+      "location": {
+        "lat": 19.161401,
+        "lon": 79.635727
+      },
+      "area_hectares": 15.95,
+      "has_pest": true,
+      "pest_severity": 0.51,
+      "health_score": 0.65,
+      "drone_image": "data/raw/drone/field_034.png",
+      "ndvi_image": "data/raw/satellite/field_034_ndvi.png"
+    },
+    {
+      "field_id": "field_035",
+      "location": {
+        "lat": 20.775857,
+        "lon": 79.269087
+      },
+      "area_hectares": 12.2,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.87,
+      "drone_image": "data/raw/drone/field_035.png",
+      "ndvi_image": "data/raw/satellite/field_035_ndvi.png"
+    },
+    {
+      "field_id": "field_036",
+      "location": {
+        "lat": 19.888522,
+        "lon": 79.198427
+      },
+      "area_hectares": 3.07,
+      "has_pest": true,
+      "pest_severity": 0.78,
+      "health_score": 0.57,
+      "drone_image": "data/raw/drone/field_036.png",
+      "ndvi_image": "data/raw/satellite/field_036_ndvi.png"
+    },
+    {
+      "field_id": "field_037",
+      "location": {
+        "lat": 20.283193,
+        "lon": 79.781201
+      },
+      "area_hectares": 14.01,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.87,
+      "drone_image": "data/raw/drone/field_037.png",
+      "ndvi_image": "data/raw/satellite/field_037_ndvi.png"
+    },
+    {
+      "field_id": "field_038",
+      "location": {
+        "lat": 18.025786,
+        "lon": 78.841502
+      },
+      "area_hectares": 15.4,
+      "has_pest": true,
+      "pest_severity": 0.48,
+      "health_score": 0.65,
+      "drone_image": "data/raw/drone/field_038.png",
+      "ndvi_image": "data/raw/satellite/field_038_ndvi.png"
+    },
+    {
+      "field_id": "field_039",
+      "location": {
+        "lat": 19.922611,
+        "lon": 78.888353
+      },
+      "area_hectares": 9.94,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.76,
+      "drone_image": "data/raw/drone/field_039.png",
+      "ndvi_image": "data/raw/satellite/field_039_ndvi.png"
+    },
+    {
+      "field_id": "field_040",
+      "location": {
+        "lat": 20.154525,
+        "lon": 79.71078
+      },
+      "area_hectares": 18.1,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.83,
+      "drone_image": "data/raw/drone/field_040.png",
+      "ndvi_image": "data/raw/satellite/field_040_ndvi.png"
+    },
+    {
+      "field_id": "field_041",
+      "location": {
+        "lat": 21.921019,
+        "lon": 79.538787
+      },
+      "area_hectares": 3.52,
+      "has_pest": true,
+      "pest_severity": 0.6,
+      "health_score": 0.62,
+      "drone_image": "data/raw/drone/field_041.png",
+      "ndvi_image": "data/raw/satellite/field_041_ndvi.png"
+    },
+    {
+      "field_id": "field_042",
+      "location": {
+        "lat": 20.103969,
+        "lon": 78.385051
+      },
+      "area_hectares": 17.19,
+      "has_pest": true,
+      "pest_severity": 0.64,
+      "health_score": 0.61,
+      "drone_image": "data/raw/drone/field_042.png",
+      "ndvi_image": "data/raw/satellite/field_042_ndvi.png"
+    },
+    {
+      "field_id": "field_043",
+      "location": {
+        "lat": 18.631139,
+        "lon": 78.843815
+      },
+      "area_hectares": 9.84,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.78,
+      "drone_image": "data/raw/drone/field_043.png",
+      "ndvi_image": "data/raw/satellite/field_043_ndvi.png"
+    },
+    {
+      "field_id": "field_044",
+      "location": {
+        "lat": 21.948983,
+        "lon": 79.884588
+      },
+      "area_hectares": 13.61,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.85,
+      "drone_image": "data/raw/drone/field_044.png",
+      "ndvi_image": "data/raw/satellite/field_044_ndvi.png"
+    },
+    {
+      "field_id": "field_045",
+      "location": {
+        "lat": 19.427611,
+        "lon": 78.34147
+      },
+      "area_hectares": 2.33,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.79,
+      "drone_image": "data/raw/drone/field_045.png",
+      "ndvi_image": "data/raw/satellite/field_045_ndvi.png"
+    },
+    {
+      "field_id": "field_046",
+      "location": {
+        "lat": 19.771385,
+        "lon": 78.855988
+      },
+      "area_hectares": 19.78,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.79,
+      "drone_image": "data/raw/drone/field_046.png",
+      "ndvi_image": "data/raw/satellite/field_046_ndvi.png"
+    },
+    {
+      "field_id": "field_047",
+      "location": {
+        "lat": 19.474626,
+        "lon": 78.674048
+      },
+      "area_hectares": 15.38,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.72,
+      "drone_image": "data/raw/drone/field_047.png",
+      "ndvi_image": "data/raw/satellite/field_047_ndvi.png"
+    },
+    {
+      "field_id": "field_048",
+      "location": {
+        "lat": 19.982835,
+        "lon": 79.970304
+      },
+      "area_hectares": 7.2,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.81,
+      "drone_image": "data/raw/drone/field_048.png",
+      "ndvi_image": "data/raw/satellite/field_048_ndvi.png"
+    },
+    {
+      "field_id": "field_049",
+      "location": {
+        "lat": 21.796604,
+        "lon": 78.716532
+      },
+      "area_hectares": 10.08,
+      "has_pest": false,
+      "pest_severity": 0,
+      "health_score": 0.76,
+      "drone_image": "data/raw/drone/field_049.png",
+      "ndvi_image": "data/raw/satellite/field_049_ndvi.png"
+    }
+  ],
+  "total_fields": 50,
+  "generation_date": "2025-12-05T15:54:38.247072"
+}
